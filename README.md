@@ -1,0 +1,50 @@
+![Contribution art](gitartwork.svg)
+
+# Stefan Baudoin
+
+I build free, open tools for learning **physics** and **cosmology**, reading **Scripture**, and getting around **Hoorn** by mobility scooter.
+
+---
+
+### 🔭 Physics & Cosmology
+
+| Project | What it is |
+|---|---|
+| [**Open Cosmology**](https://opencosmology.eu) · [code](https://github.com/stefan123-physics/open-cosmology) | A free five-year programme in physics and mathematics leading to cosmology, rewritten in plain language from MIT OpenCourseWare |
+| [**Quantum Library**](https://quantum-library-gamma.vercel.app) · [code](https://github.com/stefan123-physics/quantum-library) | A reader for physics formulas in English and Dutch, with worked examples and study tools |
+| [**Physics Formulas**](https://physics-formulas-blue.vercel.app) · [code](https://github.com/stefan123-physics/physics-formulas) | Essential formulas by topic, with flashcards and printable PDFs |
+| [**Periodic Table**](https://periotic-table.vercel.app) · [code](https://github.com/stefan123-physics/periotic-table) | All 118 elements, with properties and everyday uses |
+
+### 📖 Scripture
+
+| Project | What it is |
+|---|---|
+| [**Tanach**](https://tanach.vercel.app) · [code](https://github.com/stefan123-physics/tanach) | The Hebrew Bible in Hebrew and English, with a Jewish calendar and weekly readings |
+| [**Bible Reader**](https://github.com/stefan123-physics/bible-old-and-new-testament) | A clean reader for the Bible, built with Next.js |
+| [**Forty Days**](https://forty-days-mu.vercel.app) · [code](https://github.com/stefan123-physics/forty-days) | Forty boxes, one for each day kept |
+
+### 🛵 Around Hoorn
+
+| Project | What it is |
+|---|---|
+| [**Scootmobiel Hoorn**](https://scootmobieltocht-hoorn-nl.vercel.app) · [code](https://github.com/stefan123-physics/scootmobieltocht-hoorn-nl) | A mobility scooter route planner that prefers cycle paths and quiet streets, and never uses stairs |
+
+---
+
+### 🛠️ Built With
+
+<p>
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
+  <img src="https://img.shields.io/badge/-MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white" alt="MapLibre"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=stefan123-physics&theme=radical" alt="GitHub streak"/>
+</p>
