@@ -20,7 +20,7 @@ I build free, open tools for learning **physics** and **cosmology**, reading **S
 | Project | What it is |
 |---|---|
 | [**Tanach**](https://tanach.vercel.app) · [code](https://github.com/stefan123-physics/tanach) | The Hebrew Bible in Hebrew and English, with a Jewish calendar and weekly readings |
-| [**Bible Reader**](https://github.com/stefan123-physics/bible-old-and-new-testament) | A clean reader for the Bible, built with Next.js |
+| [**Bible Reader**](https://bible-old-and-new-testament.vercel.app) · [code](https://github.com/stefan123-physics/bible-old-and-new-testament) | A clean reader for the Bible, built with Next.js |
 | [**Forty Days**](https://forty-days-mu.vercel.app) · [code](https://github.com/stefan123-physics/forty-days) | Forty boxes, one for each day kept |
 
 ### 🛵 Around Hoorn
