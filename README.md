@@ -13,7 +13,7 @@ I build free, open tools for learning **physics** and **cosmology**, reading **S
 | [**Open Cosmology**](https://opencosmology.eu) · [code](https://github.com/stefan123-physics/open-cosmology) | A free five-year programme in physics and mathematics leading to cosmology, rewritten in plain language from MIT OpenCourseWare |
 | [**Quantum Library**](https://quantum-library-gamma.vercel.app) · [code](https://github.com/stefan123-physics/quantum-library) | A reader for physics formulas in English and Dutch, with worked examples and study tools |
 | [**Physics Formulas**](https://physics-formulas-blue.vercel.app) · [code](https://github.com/stefan123-physics/physics-formulas) | Essential formulas by topic, with flashcards and printable PDFs |
-| [**Periodic Table**](https://periotic-table.vercel.app) · [code](https://github.com/stefan123-physics/periotic-table) | All 118 elements, with properties and everyday uses |
+| [**Periodic Table**](https://periodic-table-eight-swart.vercel.app) · [code](https://github.com/stefan123-physics/periodic-table) | All 118 elements, with properties and everyday uses |
 
 ### 📖 Scripture
 
