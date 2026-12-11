@@ -1,8 +1,8 @@
 ![Contribution art](gitartwork.svg)
 
-# Stefan Baudoin
+# Stefan Raimon Baudoin
 
-I build free, open tools for learning **physics** and **cosmology**, reading **Scripture**, and getting around **Hoorn** by mobility scooter.
+I build free, open tools for learning **physics** and **cosmology**, reading **Scripture**.
 
 ---
 
